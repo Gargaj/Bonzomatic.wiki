@@ -20,7 +20,7 @@ _Note:_ All of the software used below is platform-independent, so it's theoreti
 
 # Variation 2: The network method
 * Get [OBS-NDI](https://github.com/Palakis/obs-ndi/releases) and install it. 
-* Configure Bonzomatic's config.json (again, see [README.md](https://github.com/Gargaj/Bonzomatic/blob/master/README.md)) to enable NDI - make sure to give the two PC-s distinct names so you can tell which is which.
+* Configure Bonzomatic's config.json (again, see [README.md](https://github.com/Gargaj/Bonzomatic/blob/master/README.md)) to enable NDI - make sure to give the two PC-s distinct names in the "identifier" field so you can tell which is which.
 * Connect the three machines on a LAN - make sure the machines can ping each other. Generally a good idea to have this network separate from any other network you may have at your party unless you want to risk someone messing with it.
 
 # Set up OBS
