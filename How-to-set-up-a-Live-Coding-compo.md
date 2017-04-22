@@ -14,11 +14,12 @@ Here's how you can set up a live coding competition at your party, regardless of
 # Variation 1: The hardware method
 * Install the capture cards you have on the mixer PC
 * Connect the video coming out from the contestants PC-s to the capture cards.
-* Verify that they both receive signal - you can usually do this via capturing apps like Skype; the capture cards generally have their own apps as well.
+* Verify that they both receive signal - you can usually do this via capturing apps like Skype; the capture cards generally have their own apps as well where you can verify they're working.
 
 # Variation 2: The network method
 * Get [OBS-NDI](https://github.com/Palakis/obs-ndi/releases) and install it. 
 * Configure Bonzomatic's config.json (again, see [README.md](https://github.com/Gargaj/Bonzomatic/blob/master/README.md)) to enable NDI - make sure to give the two PC-s distinct names so you can tell which is which.
+* Connect the three machines on a LAN - make sure the machines can ping each other.
 
 # Set up OBS
 * In the main screen of OBS, add three scenes (lower left list) - you'll need one for each PC and one split-screen. Name them accordingly ("Left PC", "Right PC", "Split")
