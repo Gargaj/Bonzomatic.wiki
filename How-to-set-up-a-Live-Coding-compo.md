@@ -19,7 +19,7 @@ Here's how you can set up a live coding competition at your party, regardless of
 # Variation 2: The network method
 * Get [OBS-NDI](https://github.com/Palakis/obs-ndi/releases) and install it. 
 * Configure Bonzomatic's config.json (again, see [README.md](https://github.com/Gargaj/Bonzomatic/blob/master/README.md)) to enable NDI - make sure to give the two PC-s distinct names so you can tell which is which.
-* Connect the three machines on a LAN - make sure the machines can ping each other.
+* Connect the three machines on a LAN - make sure the machines can ping each other. Generally a good idea to have this network separate from any other network you may have at your party unless you want to risk someone messing with it.
 
 # Set up OBS
 * In the main screen of OBS, add three scenes (lower left list) - you'll need one for each PC and one split-screen. Name them accordingly ("Left PC", "Right PC", "Split")
