@@ -3,8 +3,8 @@ Here's how you can set up a live coding competition at your party, regardless of
 # The ingredients
 * Two computers for the contestants - these can be laptops, just make sure they're muscular enough to take complex shaders. Also make sure they have a way to receive audio input from the music.
 * A main computer that serves as a video mixer - this is usually your compo machine connected to the bigscreen.
-* **For the hardware method:** Two capture cards (internal or external) and cables to connect them.
-* **For the network method:** At least a 100Mbit network that connects the three computers.
+* **For the hardware method:** Two capture cards (internal or external) that can take the video output from the contestants' PC-s, and cables to connect them.
+* **For the network method:** At least a 100Mbit network (Gbit preferred) that connects the three computers.
 
 # Basic installation steps
 * Get [Bonzomatic](https://github.com/Gargaj/Bonzomatic/releases) and install it on the contestants' PC-s. Make sure it runs on both machines. Edit the config.json to your needs (see [README.md](https://github.com/Gargaj/Bonzomatic/blob/master/README.md))
