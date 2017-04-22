@@ -13,7 +13,7 @@ Here's how you can set up a live coding competition at your party, regardless of
 
 # Variation 1: The hardware method
 * Install the capture cards you have on the mixer PC
-* Connect the video coming out from the contestants PC-s to the capture cards.
+* Connect the video coming out from the contestants' PC-s to the capture cards.
 * Verify that they both receive signal - you can usually do this via capturing apps like Skype; the capture cards generally have their own apps as well where you can verify they're working.
 
 # Variation 2: The network method
