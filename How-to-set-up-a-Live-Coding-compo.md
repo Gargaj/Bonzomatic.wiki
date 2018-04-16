@@ -3,6 +3,8 @@ Here's how you can set up a live coding competition at your party, regardless of
 # The methods
 There's two ways you can go about setting a compo up: **the hardware method** will transmit the video signals through HDMI and will need extra hardware, **the network method** will transmit the video signals via software through TCP/IP, which will put a bit more load on the computers.
 
+Start by picking the one you can afford.
+
 # The ingredients
 * Two computers for the contestants - these can be laptops, just make sure they're muscular enough to take complex shaders. Also make sure they have a way to receive audio input from the music.
 * A main computer that serves as a video mixer - this is usually your compo machine connected to the bigscreen.
