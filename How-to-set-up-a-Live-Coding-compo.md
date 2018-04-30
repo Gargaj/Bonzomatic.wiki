@@ -40,6 +40,7 @@ Start by picking the one you can afford.
 If you got this far, it means you have three sources, you can toggle between them by selecting the respective scenes, and it is displayed on the bigscreen in a fancy manner. The hard part is done.
 
 # Tips and tricks
+* Don't rely on system fonts! Courier New is a nice font, but it's so thin it becomes harder to read with a background effect, especially when you're using NDI or the compo is livestreamed. Consider using something like http://input.fontbureau.com/ instead.
 * Always a good idea to have a fourth scene with a static image you can cut to if you have to do some maintenance.
 * If you're using NDI, quitting Bonzomatic _might_ require you to reset the NDI source. Usually it doesn't, but be prepared.
 * If you want to put overlays on, use the "Image" source type.
