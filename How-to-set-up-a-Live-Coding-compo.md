@@ -17,7 +17,7 @@ Start by picking the one you can afford.
 * In this guide we'll be referring to two PC-s, but if you want to have a competition with three or more, there's no theoretical limit to how many you can have at the same time.
 
 # Basic installation steps
-* Get [Bonzomatic](https://github.com/Gargaj/Bonzomatic/releases) and install it on the contestants' PC-s. Make sure it runs on both machines. Edit the config.json to your needs (see [README.md](https://github.com/Gargaj/Bonzomatic/blob/master/README.md))
+* Get [Bonzomatic](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) and install it on the contestants' PC-s. Make sure it runs on both machines. Edit the config.json to your needs (see [README.md](https://github.com/Gargaj/Bonzomatic/blob/master/README.md))
 * Get [OBS Studio](https://obsproject.com/download) and install it on the mixer PC
 * Set your mixer PC to expanded desktop - **NOT** clone mode!
 
